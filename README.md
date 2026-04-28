@@ -64,28 +64,6 @@ The platform integrates an AI assistant that helps users understand Odoo concept
 
 ---
 
-## How to Run the Project
-
-1. Clone the repository:
-
-```
-git clone https://github.com/your-username/odoo-nexus.git
-```
-
-2. Install dependencies:
-
-```
-npm install
-```
-
-3. Run the development server:
-
-```
-npm run dev
-```
-
----
-
 ## Author
 
 Zainab Shaabneh
