@@ -1,20 +1,72 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Odoo-Website
+## Overview
 
-# Run and deploy your AI Studio app
+Odoo website is a modern web platform designed to simplify learning and exploring Odoo ERP concepts. It provides structured educational content, interactive pages, and an AI-powered assistant to help users understand Odoo fundamentals and functional workflows.
 
-This contains everything you need to run your app locally.
+The platform focuses on delivering a clean user experience with fast performance and intuitive navigation.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1YJGDE-GIyC0ZtoKDIZ2Bhe7_m2VQWbHI
+---
 
-## Run Locally
+## Features
 
-**Prerequisites:**  Node.js
+* Interactive and responsive user interface
+* Educational content for Odoo basics and functional modules
+* AI-powered assistant for answering user questions
+* Multi-page navigation (Home, Blog, Contact, Learning Sections)
+* Clean and modular component-based architecture
 
+---
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Tech Stack
+
+* Frontend: React + TypeScript
+* Build Tool: Vite
+* Styling: CSS
+* AI Integration: Google Gemini API
+
+---
+
+## Project Structure
+
+```
+src/
+ ├── components/      # Reusable UI components
+ ├── pages/          # Main application pages
+ ├── services/       # API and external integrations
+ ├── assets/         # Images and static files
+ └── App.tsx         # Main app entry
+```
+
+---
+
+## Key Highlight
+
+The platform integrates an AI assistant that helps users understand Odoo concepts by generating explanations and guidance dynamically. This feature enhances the learning experience and demonstrates the use of modern AI tools within frontend applications.
+
+---
+
+## What I Learned
+
+* Building scalable frontend applications using React and TypeScript
+* Structuring projects using reusable components
+* Integrating external APIs (AI services)
+* Improving UI/UX design and user interaction
+* Managing application state and data flow
+
+---
+
+## Future Improvements
+
+* Add user authentication system
+* Connect to a backend for dynamic data storage
+* Improve AI assistant with context-based responses
+* Add dashboard and personalized learning features
+
+---
+
+## Author
+
+Zainab Shaabneh
+Computer Engineer | Frontend Developer
+
+GitHub: https://github.com/ZZainabshaabneh
