@@ -1,7 +1,4 @@
 # Odoo-Website
-Odoo website is a modern web platform designed to simplify learning and exploring Odoo ERP concepts.
-# Odoo Platform
-
 ## Overview
 
 Odoo website is a modern web platform designed to simplify learning and exploring Odoo ERP concepts. It provides structured educational content, interactive pages, and an AI-powered assistant to help users understand Odoo fundamentals and functional workflows.
