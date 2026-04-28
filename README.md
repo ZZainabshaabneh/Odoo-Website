@@ -61,6 +61,12 @@ The platform integrates an AI assistant that helps users understand Odoo concept
 * Add dashboard and personalized learning features
 
 ---
+## Screenshots
+
+<img width="1916" height="852" alt="image" src="https://github.com/user-attachments/assets/b5416d98-8a19-4b8c-bc1d-791d2171f361" />
+<img width="1918" height="856" alt="image" src="https://github.com/user-attachments/assets/4b53e055-188d-48bf-be55-ce5ffe7a8ded" />
+<img width="1918" height="925" alt="image" src="https://github.com/user-attachments/assets/ffd00b16-2690-4dc0-9ee5-945b00dc2aa4" />
+<img width="1918" height="852" alt="image" src="https://github.com/user-attachments/assets/e9c1d867-ea80-4cd6-90ef-fe3e0a465345" />
 
 ## Author
 
